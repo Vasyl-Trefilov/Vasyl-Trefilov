@@ -50,11 +50,7 @@ My org for rethinking old things with Rust and GPUs. Pure Rust (or GLSL), no C++
 | [**RustingStrata**](https://github.com/RustingStudio/RustingStrata) | MoE inference engine for Qwen3.5/3.6 GGUF, CPU+GPU hybrid experts | **2x** llama.cpp prefill, **1.5x** decode on a 12 GB card |
 | [**RustingEngine**](https://github.com/RustingStudio/RustingEngine) | Vulkan game engine for huge physics scenes, with an editor | **50,000** colliding GPU cubes at **119 FPS** |
 | [**RustingBrain**](https://github.com/RustingStudio/RustingBrain) | Deep-learning library, XOR to a 300M-param transformer | Ties or beats PyTorch `torch.compile` |
-| [**RustingShader**](https://github.com/RustingStudio/RustingShader) | Cinematic Iris shader pack for Minecraft | Gravitationally lensed black hole in the End |
-
-### [unyt.org](https://github.com/unyt-org)
-
-Core developer for a new programming language with natively built-in state sharing and data synchronization out of the box.
+| [**RustingShader**](https://github.com/RustingStudio/RustingShader) | Cinematic Iris shader pack for Minecraft | Gravita
 
 ### AI & 3D systems
 
