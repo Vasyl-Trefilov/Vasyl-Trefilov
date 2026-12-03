@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:f74c00&height=200&section=header&text=Vasyl%20Trefilov&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Systems%20%E2%80%A2%20Graphics%20%E2%80%A2%20AI%20%E2%80%A2%20Fullstack&descAlignY=58&descSize=18" width="100%" alt="Vasyl Trefilov">
 
 <a href="https://github.com/Vasyl-Trefilov">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F74C00&center=true&vCenter=true&width=700&lines=I+build+engines+from+scratch+in+Rust;Vulkan+%E2%80%A2+CUDA+%E2%80%A2+GLSL+%E2%80%A2+SystemVerilog;Beating+llama.cpp+and+PyTorch+on+a+3060;Founder+of+RustingStudio;And+yes%2C+I+use+Arch+BTW" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F74C00&center=true&vCenter=true&width=700&lines=I+build+engines+from+scratch+in+Rust;Vulkan+%E2%80%A2+CUDA+%E2%80%A2+GLSL+%E2%80%A2+SystemVerilog;Faster+than+llama.cpp+on+a+12+GB+3060;Founder+of+RustingStudio;And+yes%2C+I+use+Arch+BTW" alt="Typing intro">
 </a>
 
 [![RustingStudio](https://img.shields.io/badge/org-RustingStudio-f74c00?style=flat-square&logo=rust&logoColor=white)](https://github.com/RustingStudio)
@@ -13,7 +13,9 @@
 
 ## About me
 
-Self-taught developer with 4+ years of deep-dive experience in systems programming, custom engines and AI infrastructure. I like building the thing everyone else imports: game engines, deep-learning frameworks, inference runtimes, even a processor. Then I benchmark it against the big names on my own desktop (RTX 3060 12 GB, Ryzen 5 7600X).
+Self-taught developer, 4+ years in systems programming, custom engines and AI infrastructure. I like building the thing everyone else imports: game engines, deep-learning frameworks, inference runtimes, even a processor. Then I benchmark it against the big names on my own desktop (RTX 3060 12 GB, Ryzen 5 7600X) and write down the conditions.
+
+**Open to remote contract work and jobs** in GPU programming, ML inference and Rust systems.
 
 - Writing almost everything in **Rust** these days, from GPU kernels to web backends
 - Graphics: **Vulkan** engine, **GLSL** shaders, **Three.js** scenes, OpenGL for fun
@@ -25,13 +27,13 @@ Self-taught developer with 4+ years of deep-dive experience in systems programmi
 ## Core stack
 
 ![Arch Linux](https://img.shields.io/badge/OS-ArchLinux-blue?style=for-the-badge&logo=archlinux&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-Expert-orange?style=for-the-badge&logo=rust&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-Expert-red?style=for-the-badge&logo=vulkan&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Daily-orange?style=for-the-badge&logo=rust&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-Engine-red?style=for-the-badge&logo=vulkan&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-NVRTC-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![GLSL](https://img.shields.io/badge/GLSL-Shaders-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-Expert-green?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-Expert-blue?style=for-the-badge&logo=react&logoColor=white)
-![ML](https://img.shields.io/badge/Machine_Learning-Expert-lightgrey?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Backends-green?style=for-the-badge&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-Frontends-blue?style=for-the-badge&logo=react&logoColor=white)
+![ML](https://img.shields.io/badge/ML-Training_%26_inference-lightgrey?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,cpp,c,ts,js,python,go,java,nodejs,react,threejs,postgres,mysql&theme=dark" alt="Languages and frameworks"></a>
@@ -47,14 +49,14 @@ My org for rethinking old things with Rust and GPUs. Pure Rust (or GLSL), no C++
 
 | Project | What it is | Headline |
 | :--- | :--- | :--- |
-| [**RustingStrata**](https://github.com/RustingStudio/RustingStrata) | MoE inference engine for Qwen3.5/3.6 GGUF, CPU+GPU hybrid experts | **2x** llama.cpp prefill, **1.5x** decode on a 12 GB card |
-| [**RustingEngine**](https://github.com/RustingStudio/RustingEngine) | Vulkan game engine for huge physics scenes, with an editor | **50,000** colliding GPU cubes at **119 FPS** |
-| [**RustingBrain**](https://github.com/RustingStudio/RustingBrain) | Deep-learning library, XOR to a 300M-param transformer | Ties or beats PyTorch `torch.compile` |
-| [**RustingShader**](https://github.com/RustingStudio/RustingShader) | Cinematic Iris shader pack for Minecraft | Gravita
+| [**RustingStrata**](https://github.com/RustingStudio/RustingStrata) | Pure-Rust GGUF inference for MoE models bigger than VRAM, CUDA and Vulkan | Qwen3.6-35B-A3B at **80.5 tok/s** vs 64.4 for llama.cpp on a 12 GB card |
+| [**RustingBrain**](https://github.com/RustingStudio/RustingBrain) | Deep-learning library with NVRTC CUDA kernels, XOR to a 300M-param transformer | Ties or beats PyTorch `torch.compile` training a 101.7M model |
+| [**RustingFrame**](https://github.com/RustingStudio/RustingFrame) | HTTP server for image and video diffusion (FLUX.2, SANA, Wan 2.2) on RustingBrain | 1024² SANA-Sprint image in **1.88 s**, Wan VAE decode **2.9x** faster than diffusers |
+| [**RustingEngine**](https://github.com/RustingStudio/RustingEngine) | Vulkan game engine for huge GPU physics scenes, with an editor | 10,000 orbiting cubes at **2,191 FPS** at 1080p |
+| [**RustingPU**](https://github.com/RustingStudio/RustingPU) | 8x8 INT8 systolic array in SystemVerilog, driven from Rust through Verilator | Bit-exact, **97.25%** on MNIST |
+| [**RustingShader**](https://github.com/RustingStudio/RustingShader) | Cinematic Iris shader pack for Minecraft | A gravitationally lensed black hole in the End |
 
-### AI & 3D systems
-
-Hybrid RAG/LoRA microservice ecosystems and physically inspired visual simulations with custom GLSL shaders.
+All numbers are measured on an RTX 3060 12 GB and a Ryzen 5 7600X; each repo says how.
 
 ## Gallery
 
@@ -71,18 +73,15 @@ Hybrid RAG/LoRA microservice ecosystems and physically inspired visual simulatio
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**RustingPU**](https://github.com/Vasyl-Trefilov/RustingPU) | Processor RTL in SystemVerilog, simulated with Verilator and driven from Rust | SystemVerilog, Rust |
+| [**RustingMedia**](https://github.com/Vasyl-Trefilov/RustingMedia) | Image-to-3D: one picture to a textured GLB, trained from scratch on one RTX 3060 | Rust, CUDA |
+| [**minecraftAIs**](https://github.com/Vasyl-Trefilov/minecraftAIs) | Minecraft bots that learn from screen recordings (behaviour cloning, CoordConv) | Python, TensorFlow |
 | [**NoctiVpn**](https://github.com/Vasyl-Trefilov/NoctiVpn) | VPN service: control plane, proxy agents and a Telegram bot | Rust, Docker, Postgres |
 | [**quellwerke-ai**](https://github.com/Vasyl-Trefilov/quellwerke-ai) | GPT + RAG chatbot with a fine-tuned LoRA model and a Rust crawler | Node.js, FastAPI, Qdrant, Rust |
-| [**qdrant-lora-microservices**](https://github.com/Vasyl-Trefilov/qdrant-lora-microservices) | AI microservices: Postgres + Qdrant vector search + LoRA inference | Node.js, Python, Docker |
-| [**minecraftAIs**](https://github.com/Vasyl-Trefilov/minecraftAIs) | Minecraft bots that learn to chop trees and PvP from screen recordings and RL | Python |
-| [**PolicyTablet**](https://github.com/Vasyl-Trefilov/PolicyTablet) | Forge 1.20.1 mod for zone-capture games: zones, income and a live map | Java |
 | [**geowasm**](https://github.com/Vasyl-Trefilov/geowasm) | GeoGebra-style geometry engine compiled to WebAssembly | Rust, WASM, React |
+| [**PolicyTablet**](https://github.com/Vasyl-Trefilov/PolicyTablet) | Forge 1.20.1 mod for zone-capture games: zones, income and a live map | Java |
 | [**react-axum-messenger**](https://github.com/Vasyl-Trefilov/react-axum-messenger) | Messenger with an Axum backend and React frontend | Rust, TypeScript |
 | [**threejs-backgrounds**](https://github.com/Vasyl-Trefilov/threejs-backgrounds) | Math-driven animated Three.js backgrounds | JavaScript, Three.js |
 | [**assemblyCube**](https://github.com/Vasyl-Trefilov/assemblyCube) | ASCII square drawn by x86-64 assembly with ANSI escapes | Assembly |
-| [**rusty_c**](https://github.com/Vasyl-Trefilov/rusty_c) | Calling a static C library from Rust over FFI | Rust, C |
-| [**TensorFlow-Journey**](https://github.com/Vasyl-Trefilov/TensorFlow-Journey) | My path through TensorFlow, from basics up | Python |
 
 ## GitHub stats
 
